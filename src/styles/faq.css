@@ -1,0 +1,22 @@
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.question {
+  background: var(--surface);
+  color: var(--text);
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.answer {
+  display: none;
+  padding: 10px;
+  color: var(--muted);
+}
+
+.faq-item.open .answer {
+  display: block;
+}

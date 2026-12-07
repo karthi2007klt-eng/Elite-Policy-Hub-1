@@ -1,0 +1,14 @@
+.add-policy-card{width:min(440px,94%);max-height:92vh;overflow-y:auto}
+.add-policy-card h3{margin:0 0 6px}
+.add-policy-sub{color:var(--muted);margin:0 0 14px;line-height:1.5}
+.add-policy-card label{display:grid;gap:6px;font-size:.9rem;color:var(--muted)}
+.add-policy-card select{
+  padding:12px 14px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:var(--surface);
+  color:var(--text);
+}
+.add-policy-actions{display:flex;gap:10px;flex-wrap:wrap}
+.add-policy-secondary{background:transparent;border:1px solid var(--border);color:var(--text)}
+.card .add-policy-btn{margin-top:14px}

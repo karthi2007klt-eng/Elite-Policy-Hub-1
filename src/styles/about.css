@@ -1,0 +1,9 @@
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px;
+}
+.team .card{text-align:center}
+@media (max-width: 768px){
+  .about-grid{grid-template-columns:1fr}
+}

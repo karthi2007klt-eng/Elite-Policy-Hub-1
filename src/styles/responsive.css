@@ -1,0 +1,7 @@
+@media (max-width: 900px){
+  .hero,.slides{min-height:60vh;height:60vh}
+}
+@media (max-width: 600px){
+  .hero,.slides{min-height:52vh;height:52vh}
+  .caption{left:6%;right:6%;bottom:10%}
+}

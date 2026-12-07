@@ -1,0 +1,172 @@
+.account-section{
+  padding:48px 0;
+}
+.account-layout{
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:28px;
+  align-items:start;
+}
+.account-sidebar{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:20px;
+  box-shadow:var(--shadow);
+  position:sticky;
+  top:90px;
+}
+.account-user{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding-bottom:16px;
+  margin-bottom:16px;
+  border-bottom:1px solid var(--border);
+}
+.account-avatar{
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:var(--primary);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+  flex-shrink:0;
+}
+.account-name{
+  margin:0;
+  font-weight:700;
+  color:var(--text);
+}
+.account-email{
+  margin:0;
+  font-size:.85rem;
+  color:var(--muted);
+}
+.account-nav{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.account-nav-link{
+  display:block;
+  width:100%;
+  text-align:left;
+  padding:10px 12px;
+  border-radius:10px;
+  color:var(--muted);
+  border:none;
+  background:none;
+  cursor:pointer;
+  font:inherit;
+}
+.account-nav-link:hover{
+  background:rgba(37,99,235,.08);
+  color:var(--primary);
+}
+.account-nav-link.active{
+  background:rgba(37,99,235,.12);
+  color:var(--primary);
+  font-weight:700;
+}
+.account-nav-link.logout{
+  color:#dc2626;
+  margin-top:8px;
+  border-top:1px solid var(--border);
+  padding-top:14px;
+  border-radius:0;
+}
+.account-content{
+  min-width:0;
+}
+.dashboard-summary{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  margin:24px 0 36px;
+}
+.dashboard-summary .card{
+  text-align:center;
+}
+.dashboard-summary h3{
+  font-size:1.8rem;
+  color:var(--primary);
+}
+.dashboard-quicklinks{
+  margin-top:12px;
+}
+.quicklink-row{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.table-wrap{
+  overflow-x:auto;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:20px;
+  box-shadow:var(--shadow);
+}
+.account-table{
+  width:100%;
+  border-collapse:collapse;
+}
+.account-table th,
+.account-table td{
+  text-align:left;
+  padding:14px 18px;
+  border-bottom:1px solid var(--border);
+  white-space:nowrap;
+}
+.account-table th{
+  color:var(--muted);
+  font-size:.85rem;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+}
+.account-table tr:last-child td{
+  border-bottom:none;
+}
+.status-pill{
+  display:inline-block;
+  padding:4px 12px;
+  border-radius:999px;
+  font-size:.85rem;
+  font-weight:700;
+}
+.status-pill.active,
+.status-pill.approved{
+  background:rgba(22,163,74,.12);
+  color:#16a34a;
+}
+.status-pill.pending{
+  background:rgba(217,119,6,.12);
+  color:#d97706;
+}
+.status-pill.rejected{
+  background:rgba(220,38,38,.12);
+  color:#dc2626;
+}
+.profile-form{
+  max-width:480px;
+}
+.account-link{
+  white-space:nowrap;
+}
+@media (max-width: 860px){
+  .account-layout{
+    grid-template-columns:1fr;
+  }
+  .account-sidebar{
+    position:static;
+  }
+  .dashboard-summary{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media (max-width: 480px){
+  .dashboard-summary{
+    grid-template-columns:1fr;
+  }
+}
